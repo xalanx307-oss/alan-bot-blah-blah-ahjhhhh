@@ -1,0 +1,1 @@
+Web: pyhton main.py
